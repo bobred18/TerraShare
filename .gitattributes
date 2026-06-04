@@ -1,0 +1,7 @@
+# Windows-only tooling: normalize text files, check them out with CRLF endings.
+* text=auto eol=crlf
+
+# Game/mod files are binary - never touch their bytes or line endings.
+*.tmod    binary
+*.wld     binary
+*.wld.bak binary
