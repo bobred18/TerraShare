@@ -2,6 +2,8 @@
 * text=auto eol=crlf
 
 # Game/mod files are binary - never touch their bytes or line endings.
-*.tmod    binary
-*.wld     binary
-*.wld.bak binary
+*.tmod      binary
+*.wld       binary
+*.wld.bak*  binary
+*.twld      binary
+*.twld.bak* binary

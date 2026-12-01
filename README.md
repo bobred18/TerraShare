@@ -5,15 +5,32 @@ Git repo. Each world has its own **lock** so only one person edits it at a time 
 but two people *can* play two different worlds at once. The mod list is synced
 too, so everyone runs the same mods.
 
-## First-time setup (once per computer)
+## First-time setup
+
+TerraShare is a **template** — each friend group runs its own private Git repo
+so only your group can push worlds and take locks.
+
+### 1. Create your group's private repo (one person, once)
+
+- Click **Use this template** on GitHub (or create a new **private** repo and
+  push a copy of these files into it).
+- Invite your friends as collaborators with **write** access (Settings →
+  Collaborators).
+
+### 2. Set up each computer (everyone, once)
 
 1. Install **Git for Windows**: https://git-scm.com/download/win
    (the default options during install are fine — just click "Next").
-2. Clone this repo anywhere on your disk:
+2. Clone **your group's private repo** anywhere on your disk:
    ```
-   git clone https://github.com/bobred18/TerraShare.git TerraShare
+   git clone https://github.com/<your-user>/<your-terrashare-repo>.git TerraShare
    ```
 3. Done. From now on you just double-click the `.bat` files.
+
+> **Requirements:** Windows, Git for Windows, and tModLoader (Steam by default;
+> see below for non-Steam installs). World saves are stored as binary `.wld`
+> files in Git history, which is fine for casual playthroughs; start a fresh
+> repo if history ever grows too large.
 
 ## Everyday playing
 
